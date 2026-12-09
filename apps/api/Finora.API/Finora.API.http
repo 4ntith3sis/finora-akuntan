@@ -1,0 +1,6 @@
+@Finora.API_HostAddress = http://localhost:5128
+
+GET {{Finora.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

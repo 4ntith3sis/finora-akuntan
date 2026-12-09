@@ -1,0 +1,6 @@
+import Link from "next/link";
+import { ProtectedShell } from "@/components/auth/protected-shell";
+
+export default function DashboardPage() {
+  return <ProtectedShell><section><p className="text-sm font-semibold uppercase tracking-[0.16em] text-teal-700">Ruang kerja Finora</p><h1 className="mt-2 text-3xl font-bold tracking-tight text-[#102a43]">Dashboard</h1><p className="mt-3 max-w-2xl leading-7 text-slate-600">Fondasi akun dan akses Anda siap. Fitur akuntansi belum termasuk dalam tahap ini.</p><div className="mt-8 grid gap-4 sm:grid-cols-2"><article className="rounded-2xl border border-slate-200 bg-white p-6"><p className="text-sm font-semibold text-slate-500">Status sesi</p><p className="mt-2 text-xl font-bold text-emerald-800">Terverifikasi</p><p className="mt-2 text-sm text-slate-600">Sesi diamankan melalui cookie HTTP-only.</p></article><article className="rounded-2xl border border-slate-200 bg-white p-6"><p className="text-sm font-semibold text-slate-500">Tahap proyek</p><p className="mt-2 text-xl font-bold text-[#102a43]">Database &amp; autentikasi</p><p className="mt-2 text-sm text-slate-600">Area ini belum menjalankan proses transaksi.</p></article></div><Link href="/" className="mt-8 inline-block font-semibold text-teal-800">Informasi status sistem →</Link></section></ProtectedShell>;
+}
